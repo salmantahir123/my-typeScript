@@ -1,0 +1,13 @@
+"use strict";
+const sum = 1 + 5;
+console.log(sum);
+const difference = 1 - 5;
+console.log(difference);
+const product = 1 * 5;
+console.log(product);
+const quotient = 1 / 5;
+console.log(quotient);
+const reminder = 1 % 5;
+console.log(reminder);
+const power = 2 ** 4;
+console.log(power);

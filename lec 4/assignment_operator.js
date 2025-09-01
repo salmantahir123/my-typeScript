@@ -1,0 +1,15 @@
+"use strict";
+let x = 5;
+console.log(x);
+let y = 54;
+y += 5;
+console.log(y);
+let z = 7;
+z -= 6;
+console.log(z);
+let a = 5;
+a *= 5;
+console.log(a);
+let b = 5;
+b /= 5;
+console.log(b);

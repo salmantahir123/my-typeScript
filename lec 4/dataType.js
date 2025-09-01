@@ -1,0 +1,11 @@
+"use strict";
+let age = 44;
+console.log(age);
+let name1 = "salman";
+console.log(name1);
+let bool = true;
+console.log(bool);
+let nullvar = null;
+console.log(nullvar);
+let undef = undefined;
+console.log(undef);
